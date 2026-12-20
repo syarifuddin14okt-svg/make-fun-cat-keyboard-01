@@ -270,3 +270,4 @@ console.log(`wrote ${outPath} (${written.length} bytes, 1024x1024 PNG)`);
 // 1024x1024) and the 1 MiB cap on both the in-memory PNG and the file
 // read back from disk, so a partial write can never pass silently.
 // Revision note: bold silhouettes first; gibberish screen text is supporting detail, not the joke carrier.
+// Second revision: red Enter key under the planted paw is the caught-in-the-act tell.
