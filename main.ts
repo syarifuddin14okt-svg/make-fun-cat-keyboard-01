@@ -271,3 +271,4 @@ console.log(`wrote ${outPath} (${written.length} bytes, 1024x1024 PNG)`);
 // read back from disk, so a partial write can never pass silently.
 // Revision note: bold silhouettes first; gibberish screen text is supporting detail, not the joke carrier.
 // Second revision: red Enter key under the planted paw is the caught-in-the-act tell.
+// Revision note: the denial framing stays explicit so the image caption reads as the cat's alibi.
