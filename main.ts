@@ -265,3 +265,7 @@ const written = readFileSync(outPath);
 validate(written);
 if (!written.equals(png)) throw new Error("read-back mismatch: entry.png differs");
 console.log(`wrote ${outPath} (${written.length} bytes, 1024x1024 PNG)`);
+
+// Revision note: validate() checks signature, IHDR dimensions (exactly
+// 1024x1024) and the 1 MiB cap on both the in-memory PNG and the file
+// read back from disk, so a partial write can never pass silently.
